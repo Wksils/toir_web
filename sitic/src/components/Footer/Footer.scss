@@ -1,0 +1,15 @@
+@use '../style_layout.scss' as *;
+
+.app-footer {
+  @extend %base-layout;
+  min-height: 3rem;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 0.8125rem;
+
+  &__inner {
+    @include container-layout(92%, auto);
+    gap: 1rem;
+  }
+}

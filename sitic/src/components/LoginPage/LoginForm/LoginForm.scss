@@ -1,0 +1,25 @@
+@use '../../style_layout.scss' as *;
+
+.login-section {
+  @extend %base-layout;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+
+  &__card {
+    @extend %card-box;
+    width: 400px;
+
+    h2 {
+      margin: 0 0 4px;
+      text-align: center;
+      color: #0f172a;
+    }
+
+    p {
+      margin: 0 0 20px;
+      text-align: center;
+      color: #64748b;
+      font-size: 14px;
+    }
+  }
+}

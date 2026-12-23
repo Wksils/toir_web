@@ -1,0 +1,17 @@
+@use '../../style_layout.scss' as *;
+
+.recent-section {
+  @extend %base-layout;
+
+  &__inner {
+    @extend %card-box;
+    @include container-layout-column(1280px, auto);
+    gap: 12px;
+
+    h3 {
+      margin: 0;
+      font-size: 16px;
+      color: #0f172a;
+    }
+  }
+}

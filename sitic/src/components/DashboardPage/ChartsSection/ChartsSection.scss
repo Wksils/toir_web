@@ -1,0 +1,21 @@
+@use '../../style_layout.scss' as *;
+
+.charts-section {
+  @extend %base-layout;
+
+  &__inner {
+    @include container-layout(1280px, auto);
+    gap: 20px;
+  }
+}
+
+.chart-box {
+  @extend %card-box;
+  flex: 1;
+
+  h3 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    color: #0f172a;
+  }
+}

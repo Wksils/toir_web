@@ -1,0 +1,29 @@
+@use '../../style_layout.scss' as *;
+
+.list-section {
+  @extend %base-layout;
+  padding: 1.5rem 0;
+
+  &__inner {
+    @extend %card-box;
+    @include container-layout-column(92%, auto);
+    gap: 1.25rem;
+  }
+
+  &__header {
+    @include container-layout(100%, auto);
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    h2 {
+      font-size: 1.25rem;
+      color: #0f172a;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+  }
+}
